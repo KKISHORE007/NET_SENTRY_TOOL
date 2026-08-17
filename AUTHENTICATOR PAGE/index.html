@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetSentry | Secure Endpoint Connection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-grid"></div>
+    
+    <div class="portal-container">
+        <div class="icon-ring">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
+        </div>
+
+        <h1>ACCESS AUTHORIZATION</h1>
+        
+        <p class="subtitle">
+            Your IT Administrator is requesting secure monitoring access to this machine. 
+            Please authorize the connection to proceed.
+        </p>
+
+        <a href="/download/netsentry" class="authorize-btn" id="downloadBtn">
+            AUTHORIZE CONNECTION
+        </a>
+
+        <div class="instructions" id="instructions" style="display: none;">
+            <h3>NEXT STEPS:</h3>
+            <ol>
+                <li>Click the downloaded <strong>NetSentry_Student.exe</strong> file.</li>
+                <li>If prompted by Windows, click <strong>More Info &rarr; Run Anyway</strong>.</li>
+                <li>Click <strong>Yes</strong> on the final authorization pop-up.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="footer">
+        SECURE ENDPOINT CONNECTION
+    </div>
+
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            setTimeout(() => {
+                this.style.display = 'none';
+                document.getElementById('instructions').style.display = 'block';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
