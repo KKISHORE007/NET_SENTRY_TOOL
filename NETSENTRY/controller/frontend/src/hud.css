@@ -1,0 +1,198 @@
+/* HUD Container */
+.hud-container-new {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1600px;
+  height: 100%;
+  background: rgba(3, 7, 18, 0.85);
+  border-top: 2px solid var(--primary);
+  border-bottom: 2px solid var(--primary);
+  clip-path: polygon(0 20px, 20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%);
+  padding: 1rem 2rem;
+  box-shadow: inset 0 0 50px rgba(14, 165, 233, 0.15), 0 0 30px rgba(0,0,0,0.9);
+}
+
+/* Top Dashboard */
+.top-dashboard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.dash-side {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.dash-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.gauge-label {
+  margin-top: 0.5rem;
+  color: #cffafe;
+  letter-spacing: 0.2em;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  text-shadow: 0 0 5px rgba(207, 250, 254, 0.5);
+}
+
+.gauge-subtext {
+  font-size: 0.6rem;
+  color: #64748b;
+  margin-top: 0.25rem;
+  text-transform: uppercase;
+}
+
+/* Center PC Area */
+.hud-center-new {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.pc-image-wrapper {
+  margin-bottom: 2rem;
+}
+
+.hud-hostname {
+  font-size: 2.5rem;
+  color: #cffafe;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin: 0.5rem 0;
+  text-shadow: 0 0 20px var(--primary);
+}
+
+.hud-ip {
+  font-family: monospace;
+  font-size: 1rem;
+  color: #94a3b8;
+  margin-bottom: 1.5rem;
+}
+
+.hud-btn-danger {
+  background: transparent;
+  color: #f43f5e;
+  border: 1px solid #f43f5e;
+  box-shadow: 0 0 10px rgba(244, 63, 94, 0.3);
+  padding: 0.75rem 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.hud-btn-danger:hover {
+  background: #f43f5e;
+  color: #fff;
+  box-shadow: 0 0 20px #f43f5e;
+}
+
+/* Horizontal Slider */
+.slider-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 1rem;
+}
+
+.slider-container {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  width: 100%;
+  padding: 1rem;
+}
+
+.slider-container::-webkit-scrollbar {
+  display: none; /* Hide scrollbar */
+}
+
+.slider-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.slider-icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid rgba(14, 165, 233, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: rgba(3, 7, 18, 0.8);
+  transition: all 0.2s ease;
+  box-shadow: inset 0 0 10px rgba(14, 165, 233, 0.2);
+}
+
+.slider-item:hover .slider-icon-box {
+  background: rgba(14, 165, 233, 0.3);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.8);
+  border-color: #fff;
+  transform: scale(1.1);
+}
+
+.slider-item.active-toggle .slider-icon-box {
+  border-color: #f59e0b;
+  color: #f59e0b;
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+
+.slider-label {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: #cffafe;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.slider-item:hover .slider-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slider-nav-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  padding: 1rem;
+  transition: all 0.2s;
+}
+
+.slider-nav-btn:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+.hud-column ::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Custom Scrollbar */
+.cyber-scroll::-webkit-scrollbar { width: 4px; }
+.cyber-scroll::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.2); }
+.cyber-scroll::-webkit-scrollbar-thumb { background: rgba(14, 165, 233, 0.5); border-radius: 4px; }
+.cyber-scroll::-webkit-scrollbar-thumb:hover { background: rgba(14, 165, 233, 0.8); }
